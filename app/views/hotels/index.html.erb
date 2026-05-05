@@ -1,0 +1,18 @@
+<section class="page-section">
+  <div class="page-heading">
+    <h2>Hotels</h2>
+    <p class="page-subtitle">Select a hotel to see its rooms.</p>
+  </div>
+
+  <div class="card-grid">
+    <% @hotels.each do |hotel| %>
+      <%= link_to hotel_path(hotel), class: "card card-link" do %>
+        <div>
+          <div class="card-title"><%= hotel.name %></div>
+          <div class="card-detail"><%= hotel.city %></div>
+        </div>
+        <div class="card-badge">View</div>
+      <% end %>
+    <% end %>
+  </div>
+</section>

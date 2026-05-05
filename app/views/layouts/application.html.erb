@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>APPLICATION TITLE</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag "application" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body>
+    <header class="app-header">
+      <div class="app-header__content">
+        <h1>APPLICATION TITLE</h1>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <%= yield %>
+    </main>
+  </body>
+</html>

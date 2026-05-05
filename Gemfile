@@ -8,8 +8,15 @@ gem "rails", "~> 7.1.6"
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
 gem "sprockets-rails"
 
-# Use sqlite3 as the database for Active Record
-gem "sqlite3", ">= 1.4"
+# Utilise sqlite3 uniquement pour ton ordinateur (Développement et Tests)
+group :development, :test do
+  gem "sqlite3", ">= 1.4"
+end
+
+# Utilise PostgreSQL pour le serveur en ligne (Heroku / Production)
+group :production do
+  gem "pg"
+end
 
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
